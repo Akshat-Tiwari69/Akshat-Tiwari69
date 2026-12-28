@@ -350,22 +350,39 @@ save('merges',49,'Open source',summary)
 label(0,6,'> PROJECTS',1.45)
 for(let i=100;i<477;i+=6)box(i,11,3,.6,'#29313b')
 save('projects',23,'Projects','Selected public projects')
-// Project art uses the same pixel grid and blue palette for both tiles.
+// Project artwork uses a common grid and blue palette.
 const blue='#418ac0',dim='#28587d',bright='#80c5f4'
-function project(name,slug,lines,language,icon){
+const projectCards=[]
+function languageIcon(x,y,language){
+ const rust=language==='Rust'
+ const grid=rust?[
+  '...r.r.r...','.rrrrrrrrr.','.r.......r.','r.rrrrrr..r','.r.r...r.r.',
+  'r..rrrr...r','.r.r..r..r.','r.rrr..rr.r','.r.......r.','.rrrrrrrrr.','...r.r.r...'
+ ]:[
+  '...bbbbb...','..b.bbbbb..','..bbbbbbb..','.bbbbbbbb.y','bbbbbbbbb.y',
+  'bbbb...yyyy','b.byyyyyyyy','b.yyyyyyyy.','..yyyyyyy..','..yyyyy.y..','...yyyyy...'
+ ]
+ const palette={b:'#599fd5',y:'#ffda60',r:'#f7ae81'}
+ grid.forEach((row,j)=>[...row].forEach((ch,i)=>{
+  if(palette[ch])box(x+i,y+j,1,1,palette[ch])
+ }))
+}
+function project(name,slug,lines,language,icon,title=name,width=236){
  const repo=repos.find(r=>r.name===name)
  if(!repo)return
- card(99,236)
+ card(99,width)
  add('<rect x="9" y="21" width="56" height="56" rx="4" fill="#17334a" shape-rendering="geometricPrecision"/>')
  const draw=(x,y,w,h,c)=>box(11+x*3,23+y*3,w*3,h*3,c)
  icon(draw)
- sans(75,25,name,10,light,800)
- lines.forEach((s,i)=>sans(75,40+i*10.6,s,7.8,'#bac4ce'))
+ sans(75,25,title,10,light,800)
+ lines.forEach((s,i)=>sans(75,40+i*11,s,width===480?8.6:7.8,'#bac4ce'))
  path('M79 77h2v3h3v2h-2v3h-2v-2h-1v2h-2v-3h-2v-2h4Z',green)
  label(89,78,repo.stargazerCount,1,green)
- box(183,79,5,5,blue);mono(192,84,language,6.9)
- line('M215 15h6v6m0 -6l-7 7','#8996a7',1)
- save(slug,99,name,lines.join(' '),236)
+ const langX=width-17-language.length*4.3
+ languageIcon(langX-15,75,language);mono(langX,83,language,6.9)
+ line('M'+(width-21)+' 15h6v6m0 -6l-7 7','#8996a7',1)
+ save(slug,99,title,lines.join(' '),width)
+ projectCards.push({name,slug,alt:title+' · '+lines.join(' ')+' '+language,width})
 }
 project('HireSense','hiresense',['AI recruiting platform with','résumé matching and live','video proctoring.'],'Python',b=>{
  b(2,3,12,12,dim);b(3,2,11,12,blue);b(4,3,9,10,'#17334a')
@@ -380,6 +397,19 @@ project('Trace','trace',['Turns satellite images into','road maps and simulates'
  for(const [x,y] of [[2,12],[7,7],[12,3]]){b(x-1,y-1,3,3,blue);b(x,y,1,1,'#c1ebff')}
  b(10,13,5,1,blue);b(13,10,1,5,blue)
 })
+project('samvidhan-rag','samvidhan-rag',[
+ 'Ask a question about the Constitution of India in plain English.',
+ 'Search locally for the relevant rule, its exceptions and links to the official text.'
+],'Rust',b=>{
+ // Bound volume with a brass bookmark and a search lens.
+ b(2,2,11,13,dim);b(3,1,10,12,blue);b(4,2,8,10,'#1e486e')
+ b(3,13,10,2,bright);b(3,15,10,1,blue);b(4,1,1,12,bright)
+ b(9,1,2,4,gold);b(6,6,5,1,bright);b(6,8,3,1,bright)
+ b(10,8,4,6,'#133149');b(9,9,6,4,'#133149')
+ b(10,8,4,1,'#bee8ff');b(9,9,1,4,'#bee8ff');b(14,9,1,4,'#bee8ff')
+ b(10,13,4,1,'#bee8ff');b(11,10,2,1,blue)
+ for(let i=0;i<3;i++)b(14+i,13+i,1,2,gold)
+},'Samvidhan RAG',480)
 
 // A one-year streak calculation, with the most recent 26 weeks in view.
 function activity(days){
@@ -416,15 +446,14 @@ try{
 }
 const img=(name,alt,w='100%')=>`<img src="./studio/${name}.svg" width="${w}" alt="${esc(alt)}">`
 const link=(href,image)=>`<a href="${href}">${image}</a>`
-const tiles=[]
-for(const [repo,file,desc] of [['HireSense','hiresense','HireSense · Résumé matching and video proctoring in Python'],['Trace','trace','Trace · Satellite road mapping and junction closures in Python']]){
- if(pick(repo))tiles.push(link('https://github.com/'+login+'/'+repo,img(file,desc,'49%')))
-}
+const tile=({name,slug,alt,width})=>link('https://github.com/'+login+'/'+name,img(slug,alt,width===480?'100%':'49%'))
+const rows=[projectCards.filter(p=>p.width<480).map(tile).join(' '),
+ ...projectCards.filter(p=>p.width===480).map(tile)].filter(Boolean)
 const blocks=[
  img('room','Akshat Tiwari’s pixel studio with illustrative Git commands and real public OSS merges.'),
  link('https://tiwaribabu.in',img('about','Akshat Tiwari · Computer science and AI at SRMIST. I build mapping and document search tools. Visit my portfolio.')),
  img('merges',summary),
- ...(tiles.length?[img('projects','Projects'),tiles.join(' ')]:[]),
+ ...(rows.length?[img('projects','Projects'),...rows]:[]),
  link('https://github.com/'+login+'?tab=overview',img('activity','GitHub contributions over 26 weeks, current and best streak, and annual total.'))
 ]
 const start='<!-- studio:start -->',stop='<!-- studio:end -->'

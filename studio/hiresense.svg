@@ -21,15 +21,96 @@
 <path fill="#418ac0" d="M56 35h3v3h-3Z"/>
 <text x="75" y="25" font-size="10" fill="#f0f6fc" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="800">HireSense</text>
 <text x="75" y="40" font-size="7.8" fill="#bac4ce" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="400">AI recruiting platform with</text>
-<text x="75" y="50.6" font-size="7.8" fill="#bac4ce" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="400">résumé matching and live</text>
-<text x="75" y="61.2" font-size="7.8" fill="#bac4ce" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="400">video proctoring.</text>
+<text x="75" y="51" font-size="7.8" fill="#bac4ce" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="400">résumé matching and live</text>
+<text x="75" y="62" font-size="7.8" fill="#bac4ce" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="400">video proctoring.</text>
 <path fill="#45c75c" d="M79 77h2v3h3v2h-2v3h-2v-2h-1v2h-2v-3h-2v-2h4Z"/>
 <g transform="translate(89 78)">
 <g transform="scale(1)">
 <path fill="#45c75c" d="M1 0h1v1h-1ZM2 0h1v1h-1ZM3 0h1v1h-1ZM0 1h1v1h-1ZM4 1h1v1h-1ZM4 2h1v1h-1ZM3 3h1v1h-1ZM2 4h1v1h-1ZM1 5h1v1h-1ZM0 6h1v1h-1ZM1 6h1v1h-1ZM2 6h1v1h-1ZM3 6h1v1h-1ZM4 6h1v1h-1Z"/>
 </g>
 </g>
-<path fill="#418ac0" d="M183 79h5v5h-5Z"/>
-<text x="192" y="84" font-size="6.9" fill="#9da7b4" >Python</text>
+<path fill="#599fd5" d="M181.2 75h1v1h-1Z"/>
+<path fill="#599fd5" d="M182.2 75h1v1h-1Z"/>
+<path fill="#599fd5" d="M183.2 75h1v1h-1Z"/>
+<path fill="#599fd5" d="M184.2 75h1v1h-1Z"/>
+<path fill="#599fd5" d="M185.2 75h1v1h-1Z"/>
+<path fill="#599fd5" d="M180.2 76h1v1h-1Z"/>
+<path fill="#599fd5" d="M182.2 76h1v1h-1Z"/>
+<path fill="#599fd5" d="M183.2 76h1v1h-1Z"/>
+<path fill="#599fd5" d="M184.2 76h1v1h-1Z"/>
+<path fill="#599fd5" d="M185.2 76h1v1h-1Z"/>
+<path fill="#599fd5" d="M186.2 76h1v1h-1Z"/>
+<path fill="#599fd5" d="M180.2 77h1v1h-1Z"/>
+<path fill="#599fd5" d="M181.2 77h1v1h-1Z"/>
+<path fill="#599fd5" d="M182.2 77h1v1h-1Z"/>
+<path fill="#599fd5" d="M183.2 77h1v1h-1Z"/>
+<path fill="#599fd5" d="M184.2 77h1v1h-1Z"/>
+<path fill="#599fd5" d="M185.2 77h1v1h-1Z"/>
+<path fill="#599fd5" d="M186.2 77h1v1h-1Z"/>
+<path fill="#599fd5" d="M179.2 78h1v1h-1Z"/>
+<path fill="#599fd5" d="M180.2 78h1v1h-1Z"/>
+<path fill="#599fd5" d="M181.2 78h1v1h-1Z"/>
+<path fill="#599fd5" d="M182.2 78h1v1h-1Z"/>
+<path fill="#599fd5" d="M183.2 78h1v1h-1Z"/>
+<path fill="#599fd5" d="M184.2 78h1v1h-1Z"/>
+<path fill="#599fd5" d="M185.2 78h1v1h-1Z"/>
+<path fill="#599fd5" d="M186.2 78h1v1h-1Z"/>
+<path fill="#ffda60" d="M188.2 78h1v1h-1Z"/>
+<path fill="#599fd5" d="M178.2 79h1v1h-1Z"/>
+<path fill="#599fd5" d="M179.2 79h1v1h-1Z"/>
+<path fill="#599fd5" d="M180.2 79h1v1h-1Z"/>
+<path fill="#599fd5" d="M181.2 79h1v1h-1Z"/>
+<path fill="#599fd5" d="M182.2 79h1v1h-1Z"/>
+<path fill="#599fd5" d="M183.2 79h1v1h-1Z"/>
+<path fill="#599fd5" d="M184.2 79h1v1h-1Z"/>
+<path fill="#599fd5" d="M185.2 79h1v1h-1Z"/>
+<path fill="#599fd5" d="M186.2 79h1v1h-1Z"/>
+<path fill="#ffda60" d="M188.2 79h1v1h-1Z"/>
+<path fill="#599fd5" d="M178.2 80h1v1h-1Z"/>
+<path fill="#599fd5" d="M179.2 80h1v1h-1Z"/>
+<path fill="#599fd5" d="M180.2 80h1v1h-1Z"/>
+<path fill="#599fd5" d="M181.2 80h1v1h-1Z"/>
+<path fill="#ffda60" d="M185.2 80h1v1h-1Z"/>
+<path fill="#ffda60" d="M186.2 80h1v1h-1Z"/>
+<path fill="#ffda60" d="M187.2 80h1v1h-1Z"/>
+<path fill="#ffda60" d="M188.2 80h1v1h-1Z"/>
+<path fill="#599fd5" d="M178.2 81h1v1h-1Z"/>
+<path fill="#599fd5" d="M180.2 81h1v1h-1Z"/>
+<path fill="#ffda60" d="M181.2 81h1v1h-1Z"/>
+<path fill="#ffda60" d="M182.2 81h1v1h-1Z"/>
+<path fill="#ffda60" d="M183.2 81h1v1h-1Z"/>
+<path fill="#ffda60" d="M184.2 81h1v1h-1Z"/>
+<path fill="#ffda60" d="M185.2 81h1v1h-1Z"/>
+<path fill="#ffda60" d="M186.2 81h1v1h-1Z"/>
+<path fill="#ffda60" d="M187.2 81h1v1h-1Z"/>
+<path fill="#ffda60" d="M188.2 81h1v1h-1Z"/>
+<path fill="#599fd5" d="M178.2 82h1v1h-1Z"/>
+<path fill="#ffda60" d="M180.2 82h1v1h-1Z"/>
+<path fill="#ffda60" d="M181.2 82h1v1h-1Z"/>
+<path fill="#ffda60" d="M182.2 82h1v1h-1Z"/>
+<path fill="#ffda60" d="M183.2 82h1v1h-1Z"/>
+<path fill="#ffda60" d="M184.2 82h1v1h-1Z"/>
+<path fill="#ffda60" d="M185.2 82h1v1h-1Z"/>
+<path fill="#ffda60" d="M186.2 82h1v1h-1Z"/>
+<path fill="#ffda60" d="M187.2 82h1v1h-1Z"/>
+<path fill="#ffda60" d="M180.2 83h1v1h-1Z"/>
+<path fill="#ffda60" d="M181.2 83h1v1h-1Z"/>
+<path fill="#ffda60" d="M182.2 83h1v1h-1Z"/>
+<path fill="#ffda60" d="M183.2 83h1v1h-1Z"/>
+<path fill="#ffda60" d="M184.2 83h1v1h-1Z"/>
+<path fill="#ffda60" d="M185.2 83h1v1h-1Z"/>
+<path fill="#ffda60" d="M186.2 83h1v1h-1Z"/>
+<path fill="#ffda60" d="M180.2 84h1v1h-1Z"/>
+<path fill="#ffda60" d="M181.2 84h1v1h-1Z"/>
+<path fill="#ffda60" d="M182.2 84h1v1h-1Z"/>
+<path fill="#ffda60" d="M183.2 84h1v1h-1Z"/>
+<path fill="#ffda60" d="M184.2 84h1v1h-1Z"/>
+<path fill="#ffda60" d="M186.2 84h1v1h-1Z"/>
+<path fill="#ffda60" d="M181.2 85h1v1h-1Z"/>
+<path fill="#ffda60" d="M182.2 85h1v1h-1Z"/>
+<path fill="#ffda60" d="M183.2 85h1v1h-1Z"/>
+<path fill="#ffda60" d="M184.2 85h1v1h-1Z"/>
+<path fill="#ffda60" d="M185.2 85h1v1h-1Z"/>
+<text x="193.2" y="83" font-size="6.9" fill="#9da7b4" >Python</text>
 <path fill="none" stroke="#8996a7" stroke-width="1" d="M215 15h6v6m0 -6l-7 7"/>
 </svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 99" width="1440" height="297" shape-rendering="crispEdges" font-family="Consolas, 'Liberation Mono', monospace">
+<title>Samvidhan RAG</title><desc>Ask a question about the Constitution of India in plain English. Search locally for the relevant rule, its exceptions and links to the official text.</desc>
+<rect x=".5" y=".5" width="479" height="98" rx="7" shape-rendering="geometricPrecision" fill="#161b22" stroke="#29313c"/>
+<rect x="9" y="21" width="56" height="56" rx="4" fill="#17334a" shape-rendering="geometricPrecision"/>
+<path fill="#28587d" d="M17 29h33v39h-33Z"/>
+<path fill="#418ac0" d="M20 26h30v36h-30Z"/>
+<path fill="#1e486e" d="M23 29h24v30h-24Z"/>
+<path fill="#80c5f4" d="M20 62h30v6h-30Z"/>
+<path fill="#418ac0" d="M20 68h30v3h-30Z"/>
+<path fill="#80c5f4" d="M23 26h3v36h-3Z"/>
+<path fill="#ffb264" d="M38 26h6v12h-6Z"/>
+<path fill="#80c5f4" d="M29 41h15v3h-15Z"/>
+<path fill="#80c5f4" d="M29 47h9v3h-9Z"/>
+<path fill="#133149" d="M41 47h12v18h-12Z"/>
+<path fill="#133149" d="M38 50h18v12h-18Z"/>
+<path fill="#bee8ff" d="M41 47h12v3h-12Z"/>
+<path fill="#bee8ff" d="M38 50h3v12h-3Z"/>
+<path fill="#bee8ff" d="M53 50h3v12h-3Z"/>
+<path fill="#bee8ff" d="M41 62h12v3h-12Z"/>
+<path fill="#418ac0" d="M44 53h6v3h-6Z"/>
+<path fill="#ffb264" d="M53 62h3v6h-3Z"/>
+<path fill="#ffb264" d="M56 65h3v6h-3Z"/>
+<path fill="#ffb264" d="M59 68h3v6h-3Z"/>
+<text x="75" y="25" font-size="10" fill="#f0f6fc" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="800">Samvidhan RAG</text>
+<text x="75" y="40" font-size="8.6" fill="#bac4ce" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="400">Ask a question about the Constitution of India in plain English.</text>
+<text x="75" y="51" font-size="8.6" fill="#bac4ce" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="400">Search locally for the relevant rule, its exceptions and links to the official text.</text>
+<path fill="#45c75c" d="M79 77h2v3h3v2h-2v3h-2v-2h-1v2h-2v-3h-2v-2h4Z"/>
+<g transform="translate(89 78)">
+<g transform="scale(1)">
+<path fill="#45c75c" d="M1 0h1v1h-1ZM2 0h1v1h-1ZM3 0h1v1h-1ZM0 1h1v1h-1ZM4 1h1v1h-1ZM0 2h1v1h-1ZM3 2h1v1h-1ZM4 2h1v1h-1ZM0 3h1v1h-1ZM2 3h1v1h-1ZM4 3h1v1h-1ZM0 4h1v1h-1ZM1 4h1v1h-1ZM4 4h1v1h-1ZM0 5h1v1h-1ZM4 5h1v1h-1ZM1 6h1v1h-1ZM2 6h1v1h-1ZM3 6h1v1h-1Z"/>
+</g>
+</g>
+<path fill="#f7ae81" d="M433.8 75h1v1h-1Z"/>
+<path fill="#f7ae81" d="M435.8 75h1v1h-1Z"/>
+<path fill="#f7ae81" d="M437.8 75h1v1h-1Z"/>
+<path fill="#f7ae81" d="M431.8 76h1v1h-1Z"/>
+<path fill="#f7ae81" d="M432.8 76h1v1h-1Z"/>
+<path fill="#f7ae81" d="M433.8 76h1v1h-1Z"/>
+<path fill="#f7ae81" d="M434.8 76h1v1h-1Z"/>
+<path fill="#f7ae81" d="M435.8 76h1v1h-1Z"/>
+<path fill="#f7ae81" d="M436.8 76h1v1h-1Z"/>
+<path fill="#f7ae81" d="M437.8 76h1v1h-1Z"/>
+<path fill="#f7ae81" d="M438.8 76h1v1h-1Z"/>
+<path fill="#f7ae81" d="M439.8 76h1v1h-1Z"/>
+<path fill="#f7ae81" d="M431.8 77h1v1h-1Z"/>
+<path fill="#f7ae81" d="M439.8 77h1v1h-1Z"/>
+<path fill="#f7ae81" d="M430.8 78h1v1h-1Z"/>
+<path fill="#f7ae81" d="M432.8 78h1v1h-1Z"/>
+<path fill="#f7ae81" d="M433.8 78h1v1h-1Z"/>
+<path fill="#f7ae81" d="M434.8 78h1v1h-1Z"/>
+<path fill="#f7ae81" d="M435.8 78h1v1h-1Z"/>
+<path fill="#f7ae81" d="M436.8 78h1v1h-1Z"/>
+<path fill="#f7ae81" d="M437.8 78h1v1h-1Z"/>
+<path fill="#f7ae81" d="M440.8 78h1v1h-1Z"/>
+<path fill="#f7ae81" d="M431.8 79h1v1h-1Z"/>
+<path fill="#f7ae81" d="M433.8 79h1v1h-1Z"/>
+<path fill="#f7ae81" d="M437.8 79h1v1h-1Z"/>
+<path fill="#f7ae81" d="M439.8 79h1v1h-1Z"/>
+<path fill="#f7ae81" d="M430.8 80h1v1h-1Z"/>
+<path fill="#f7ae81" d="M433.8 80h1v1h-1Z"/>
+<path fill="#f7ae81" d="M434.8 80h1v1h-1Z"/>
+<path fill="#f7ae81" d="M435.8 80h1v1h-1Z"/>
+<path fill="#f7ae81" d="M436.8 80h1v1h-1Z"/>
+<path fill="#f7ae81" d="M440.8 80h1v1h-1Z"/>
+<path fill="#f7ae81" d="M431.8 81h1v1h-1Z"/>
+<path fill="#f7ae81" d="M433.8 81h1v1h-1Z"/>
+<path fill="#f7ae81" d="M436.8 81h1v1h-1Z"/>
+<path fill="#f7ae81" d="M439.8 81h1v1h-1Z"/>
+<path fill="#f7ae81" d="M430.8 82h1v1h-1Z"/>
+<path fill="#f7ae81" d="M432.8 82h1v1h-1Z"/>
+<path fill="#f7ae81" d="M433.8 82h1v1h-1Z"/>
+<path fill="#f7ae81" d="M434.8 82h1v1h-1Z"/>
+<path fill="#f7ae81" d="M437.8 82h1v1h-1Z"/>
+<path fill="#f7ae81" d="M438.8 82h1v1h-1Z"/>
+<path fill="#f7ae81" d="M440.8 82h1v1h-1Z"/>
+<path fill="#f7ae81" d="M431.8 83h1v1h-1Z"/>
+<path fill="#f7ae81" d="M439.8 83h1v1h-1Z"/>
+<path fill="#f7ae81" d="M431.8 84h1v1h-1Z"/>
+<path fill="#f7ae81" d="M432.8 84h1v1h-1Z"/>
+<path fill="#f7ae81" d="M433.8 84h1v1h-1Z"/>
+<path fill="#f7ae81" d="M434.8 84h1v1h-1Z"/>
+<path fill="#f7ae81" d="M435.8 84h1v1h-1Z"/>
+<path fill="#f7ae81" d="M436.8 84h1v1h-1Z"/>
+<path fill="#f7ae81" d="M437.8 84h1v1h-1Z"/>
+<path fill="#f7ae81" d="M438.8 84h1v1h-1Z"/>
+<path fill="#f7ae81" d="M439.8 84h1v1h-1Z"/>
+<path fill="#f7ae81" d="M433.8 85h1v1h-1Z"/>
+<path fill="#f7ae81" d="M435.8 85h1v1h-1Z"/>
+<path fill="#f7ae81" d="M437.8 85h1v1h-1Z"/>
+<text x="445.8" y="83" font-size="6.9" fill="#9da7b4" >Rust</text>
+<path fill="none" stroke="#8996a7" stroke-width="1" d="M459 15h6v6m0 -6l-7 7"/>
+</svg>
