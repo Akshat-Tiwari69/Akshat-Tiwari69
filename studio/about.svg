@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" width="1440" height="360" shape-rendering="crispEdges" font-family="Consolas, 'Liberation Mono', monospace">
+<title>Akshat Tiwari · About</title><desc>Computer science and AI at SRMIST. Mapping, document search and data tools. Portfolio at tiwaribabu.in.</desc>
+<rect x=".5" y=".5" width="479" height="119" rx="7" shape-rendering="geometricPrecision" fill="#161b22" stroke="#29313c"/>
+<g transform="translate(19 17)">
+<g transform="scale(1)">
+<path fill="#45c75c" d="M0 0h1v1h-1ZM1 1h1v1h-1ZM2 2h1v1h-1ZM3 3h1v1h-1ZM2 4h1v1h-1ZM1 5h1v1h-1ZM0 6h1v1h-1ZM13 0h1v1h-1ZM14 0h1v1h-1ZM15 0h1v1h-1ZM12 1h1v1h-1ZM16 1h1v1h-1ZM12 2h1v1h-1ZM16 2h1v1h-1ZM12 3h1v1h-1ZM13 3h1v1h-1ZM14 3h1v1h-1ZM15 3h1v1h-1ZM16 3h1v1h-1ZM12 4h1v1h-1ZM16 4h1v1h-1ZM12 5h1v1h-1ZM16 5h1v1h-1ZM12 6h1v1h-1ZM16 6h1v1h-1ZM18 0h1v1h-1ZM19 0h1v1h-1ZM20 0h1v1h-1ZM21 0h1v1h-1ZM18 1h1v1h-1ZM22 1h1v1h-1ZM18 2h1v1h-1ZM22 2h1v1h-1ZM18 3h1v1h-1ZM19 3h1v1h-1ZM20 3h1v1h-1ZM21 3h1v1h-1ZM18 4h1v1h-1ZM22 4h1v1h-1ZM18 5h1v1h-1ZM22 5h1v1h-1ZM18 6h1v1h-1ZM19 6h1v1h-1ZM20 6h1v1h-1ZM21 6h1v1h-1ZM25 0h1v1h-1ZM26 0h1v1h-1ZM27 0h1v1h-1ZM24 1h1v1h-1ZM28 1h1v1h-1ZM24 2h1v1h-1ZM28 2h1v1h-1ZM24 3h1v1h-1ZM28 3h1v1h-1ZM24 4h1v1h-1ZM28 4h1v1h-1ZM24 5h1v1h-1ZM28 5h1v1h-1ZM25 6h1v1h-1ZM26 6h1v1h-1ZM27 6h1v1h-1ZM30 0h1v1h-1ZM34 0h1v1h-1ZM30 1h1v1h-1ZM34 1h1v1h-1ZM30 2h1v1h-1ZM34 2h1v1h-1ZM30 3h1v1h-1ZM34 3h1v1h-1ZM30 4h1v1h-1ZM34 4h1v1h-1ZM30 5h1v1h-1ZM34 5h1v1h-1ZM31 6h1v1h-1ZM32 6h1v1h-1ZM33 6h1v1h-1ZM36 0h1v1h-1ZM37 0h1v1h-1ZM38 0h1v1h-1ZM39 0h1v1h-1ZM40 0h1v1h-1ZM38 1h1v1h-1ZM38 2h1v1h-1ZM38 3h1v1h-1ZM38 4h1v1h-1ZM38 5h1v1h-1ZM38 6h1v1h-1Z"/>
+</g>
+</g>
+<text x="19" y="52" font-size="17" fill="#f0f6fc" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="800">Akshat Tiwari</text>
+<text x="19" y="71" font-size="9.3" fill="#d5dbe3" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="400">I study computer science and AI at SRMIST. I use Python and Rust</text>
+<text x="19" y="84" font-size="9.3" fill="#d5dbe3" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="400">to map roads from satellite images and search legal documents.</text>
+<text x="19" y="103" font-size="7.2" fill="#9da7b4" >3 followers  ·  9 public repos</text>
+<text x="192" y="103" font-size="7.6" fill="#45c75c" >tiwaribabu.in ↗</text>
+<path fill="#f0f6fc" d="M395 25h69v69h-69Z"/>
+<path fill="#161b22" d="M396 26h67v67h-67Z"/>
+<path fill="#f1f1f1" d="M399 29h61v61h-61Z"/>
+<path fill="#d8da91" d="M424 34h10v10h-10Z"/>
+<path fill="#d8da91" d="M404 44h10v10h-10Z"/>
+<path fill="#d8da91" d="M414 44h10v10h-10Z"/>
+<path fill="#d8da91" d="M424 44h10v10h-10Z"/>
+<path fill="#d8da91" d="M434 44h10v10h-10Z"/>
+<path fill="#d8da91" d="M444 44h10v10h-10Z"/>
+<path fill="#d8da91" d="M414 54h10v10h-10Z"/>
+<path fill="#d8da91" d="M424 54h10v10h-10Z"/>
+<path fill="#d8da91" d="M434 54h10v10h-10Z"/>
+<path fill="#d8da91" d="M414 64h10v10h-10Z"/>
+<path fill="#d8da91" d="M434 64h10v10h-10Z"/>
+<path fill="#d8da91" d="M404 74h10v10h-10Z"/>
+<path fill="#d8da91" d="M414 74h10v10h-10Z"/>
+<path fill="#d8da91" d="M424 74h10v10h-10Z"/>
+<path fill="#d8da91" d="M434 74h10v10h-10Z"/>
+<path fill="#d8da91" d="M444 74h10v10h-10Z"/>
+</svg>

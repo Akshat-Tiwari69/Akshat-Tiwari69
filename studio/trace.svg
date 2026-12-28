@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 99" width="708" height="297" shape-rendering="crispEdges" font-family="Consolas, 'Liberation Mono', monospace">
+<title>Trace</title><desc>Turns satellite images into road maps and simulates junction closures.</desc>
+<rect x=".5" y=".5" width="235" height="98" rx="7" shape-rendering="geometricPrecision" fill="#161b22" stroke="#29313c"/>
+<rect x="9" y="21" width="56" height="56" rx="4" fill="#17334a" shape-rendering="geometricPrecision"/>
+<path fill="#28587d" d="M17 26h3v45h-3Z"/>
+<path fill="#28587d" d="M14 29h45v3h-45Z"/>
+<path fill="#28587d" d="M29 26h3v45h-3Z"/>
+<path fill="#28587d" d="M14 41h45v3h-45Z"/>
+<path fill="#28587d" d="M41 26h3v45h-3Z"/>
+<path fill="#28587d" d="M14 53h45v3h-45Z"/>
+<path fill="#28587d" d="M53 26h3v45h-3Z"/>
+<path fill="#28587d" d="M14 65h45v3h-45Z"/>
+<path fill="#80c5f4" d="M17 59h18v3h-18Z"/>
+<path fill="#80c5f4" d="M32 44h3v18h-3Z"/>
+<path fill="#80c5f4" d="M32 44h18v3h-18Z"/>
+<path fill="#80c5f4" d="M47 32h3v15h-3Z"/>
+<path fill="#418ac0" d="M14 56h9v9h-9Z"/>
+<path fill="#c1ebff" d="M17 59h3v3h-3Z"/>
+<path fill="#418ac0" d="M29 41h9v9h-9Z"/>
+<path fill="#c1ebff" d="M32 44h3v3h-3Z"/>
+<path fill="#418ac0" d="M44 29h9v9h-9Z"/>
+<path fill="#c1ebff" d="M47 32h3v3h-3Z"/>
+<path fill="#418ac0" d="M41 62h15v3h-15Z"/>
+<path fill="#418ac0" d="M50 53h3v15h-3Z"/>
+<text x="75" y="25" font-size="10" fill="#f0f6fc" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="800">Trace</text>
+<text x="75" y="40" font-size="7.8" fill="#bac4ce" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="400">Turns satellite images into</text>
+<text x="75" y="50.6" font-size="7.8" fill="#bac4ce" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="400">road maps and simulates</text>
+<text x="75" y="61.2" font-size="7.8" fill="#bac4ce" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-weight="400">junction closures.</text>
+<path fill="#45c75c" d="M79 77h2v3h3v2h-2v3h-2v-2h-1v2h-2v-3h-2v-2h4Z"/>
+<g transform="translate(89 78)">
+<g transform="scale(1)">
+<path fill="#45c75c" d="M2 0h1v1h-1ZM1 1h1v1h-1ZM2 1h1v1h-1ZM2 2h1v1h-1ZM2 3h1v1h-1ZM2 4h1v1h-1ZM2 5h1v1h-1ZM1 6h1v1h-1ZM2 6h1v1h-1ZM3 6h1v1h-1Z"/>
+</g>
+</g>
+<path fill="#418ac0" d="M183 79h5v5h-5Z"/>
+<text x="192" y="84" font-size="6.9" fill="#9da7b4" >Python</text>
+<path fill="none" stroke="#8996a7" stroke-width="1" d="M215 15h6v6m0 -6l-7 7"/>
+</svg>
