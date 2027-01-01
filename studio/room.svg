@@ -6,12 +6,12 @@
 @keyframes breathe{50%{transform:translateY(-1px)}} @keyframes drift{to{transform:translateX(184px)}}
 @keyframes rain{to{transform:translate(-4px,12px)}}
 @keyframes type{0%,5%{transform:scaleX(1)}32%,100%{transform:scaleX(0)}}
-@keyframes page{0%,14%{opacity:1}14.285714285714286%,100%{opacity:0}}
+@keyframes page{0%,12.25%{opacity:1}12.5%,100%{opacity:0}}
 @media (prefers-reduced-motion:no-preference){
 .star{animation:blink 3s steps(4) infinite}.led{animation:blink 1.2s steps(2) infinite}
 .steam{animation:lift 2.4s steps(9) infinite}.breath{animation:breathe 3s steps(2) infinite}
 .train{animation:drift 14s steps(184) infinite}.rain{animation:rain .6s steps(6) infinite}
-.page{animation:page 42s linear infinite}
+.page{animation:page 48s linear infinite}
 .typing{opacity:1;transform-origin:0 0;animation:type 6s steps(24) infinite}
 }</style>
 <linearGradient id="wall" x2="0%" y2="100%"><stop offset="0" stop-color="#161631" stop-opacity="1"/><stop offset="0.3333333333333333" stop-color="#302546" stop-opacity="1"/><stop offset="0.6666666666666666" stop-color="#47304b" stop-opacity="1"/><stop offset="1" stop-color="#241c38" stop-opacity="1"/></linearGradient>
@@ -1273,17 +1273,17 @@
 <path fill="#ffb264" d="M163 70h3v3h-3Z"/>
 <path fill="#75f5ca" d="M168 70h3v3h-3Z"/>
 <text x="178" y="74" font-size="6" fill="#b3c9df" >~/public</text>
-<text x="320" y="74" font-size="6.5" fill="#75f5ca" text-anchor="end" font-weight="bold">13 OSS MERGES</text>
-<g class="page" opacity="1" style="animation-delay:-42s">
-<text x="158" y="90" font-size="7.5" fill="#b4a0ff" font-weight="bold">~/oss/kornia/kornia-rs</text>
+<text x="320" y="74" font-size="6.5" fill="#75f5ca" text-anchor="end" font-weight="bold">16 OSS MERGES</text>
+<g class="page" opacity="1" style="animation-delay:-48s">
+<text x="158" y="90" font-size="7.5" fill="#b4a0ff" font-weight="bold">~/oss/uutils/coreutils</text>
 <text x="158" y="101" font-size="7.8" fill="#ffe7b4" >$ git fetch upstream</text>
-<text x="158" y="112" font-size="7.6" fill="#d3ecff" >$ gh pr view 2150</text>
-<text x="158" y="123" font-size="7.6" fill="#75f5ca" font-weight="bold">MERGED  #2150  12/31</text>
+<text x="158" y="112" font-size="7.6" fill="#d3ecff" >$ gh pr view 17968</text>
+<text x="158" y="123" font-size="7.6" fill="#75f5ca" font-weight="bold">MERGED  #17968  01/01</text>
 <g class="led">
-<path fill="#75f5ca" d="M255 117h4v7h-4Z"/>
+<path fill="#75f5ca" d="M260 117h4v7h-4Z"/>
 </g>
 </g>
-<g class="page" opacity="0" style="animation-delay:-36s">
+<g class="page" opacity="0" style="animation-delay:-42s">
 <text x="158" y="90" font-size="7.5" fill="#b4a0ff" font-weight="bold">~/Trace</text>
 <text x="158" y="101" font-size="7.8" fill="#ffe7b4" >$ git push origin HEAD</text>
 <text x="158" y="112" font-size="7.6" fill="#d3ecff" >$ git log -1 --oneline</text>
@@ -1292,16 +1292,16 @@
 <path fill="#75f5ca" d="M242 117h4v7h-4Z"/>
 </g>
 </g>
-<g class="page" opacity="0" style="animation-delay:-30s">
+<g class="page" opacity="0" style="animation-delay:-36s">
 <text x="158" y="90" font-size="7.5" fill="#b4a0ff" font-weight="bold">~/oss/apache/opendal</text>
 <text x="158" y="101" font-size="7.8" fill="#ffe7b4" >$ git log -1 --oneline</text>
-<text x="158" y="112" font-size="7.6" fill="#d3ecff" >$ gh pr view 10678</text>
-<text x="158" y="123" font-size="7.6" fill="#75f5ca" font-weight="bold">MERGED  #10678  12/31</text>
+<text x="158" y="112" font-size="7.6" fill="#d3ecff" >$ gh pr view 10775</text>
+<text x="158" y="123" font-size="7.6" fill="#75f5ca" font-weight="bold">MERGED  #10775  01/01</text>
 <g class="led">
 <path fill="#75f5ca" d="M260 117h4v7h-4Z"/>
 </g>
 </g>
-<g class="page" opacity="0" style="animation-delay:-24s">
+<g class="page" opacity="0" style="animation-delay:-30s">
 <text x="158" y="90" font-size="7.5" fill="#b4a0ff" font-weight="bold">~/HireSense</text>
 <text x="158" y="101" font-size="7.8" fill="#ffe7b4" >$ git status --short</text>
 <text x="158" y="112" font-size="7.6" fill="#d3ecff" >$ git push origin HEAD</text>
@@ -1310,16 +1310,16 @@
 <path fill="#75f5ca" d="M246 117h4v7h-4Z"/>
 </g>
 </g>
-<g class="page" opacity="0" style="animation-delay:-18s">
-<text x="158" y="90" font-size="7.5" fill="#b4a0ff" font-weight="bold">~/oss/maplibre/martin</text>
+<g class="page" opacity="0" style="animation-delay:-24s">
+<text x="158" y="90" font-size="7.5" fill="#b4a0ff" font-weight="bold">~/oss/microsoft/winget-pkgs</text>
 <text x="158" y="101" font-size="7.8" fill="#ffe7b4" >$ git status --short</text>
-<text x="158" y="112" font-size="7.6" fill="#d3ecff" >$ gh pr view 4229</text>
-<text x="158" y="123" font-size="7.6" fill="#75f5ca" font-weight="bold">MERGED  #4229  12/27</text>
+<text x="158" y="112" font-size="7.6" fill="#d3ecff" >$ gh pr view 516952</text>
+<text x="158" y="123" font-size="7.6" fill="#75f5ca" font-weight="bold">MERGED  #516952  01/01</text>
 <g class="led">
-<path fill="#75f5ca" d="M255 117h4v7h-4Z"/>
+<path fill="#75f5ca" d="M265 117h4v7h-4Z"/>
 </g>
 </g>
-<g class="page" opacity="0" style="animation-delay:-12s">
+<g class="page" opacity="0" style="animation-delay:-18s">
 <text x="158" y="90" font-size="7.5" fill="#b4a0ff" font-weight="bold">~/samvidhan-rag</text>
 <text x="158" y="101" font-size="7.8" fill="#ffe7b4" >$ git log -1 --oneline</text>
 <text x="158" y="112" font-size="7.6" fill="#d3ecff" >$ git status --short</text>
@@ -1328,13 +1328,22 @@
 <path fill="#75f5ca" d="M246 117h4v7h-4Z"/>
 </g>
 </g>
-<g class="page" opacity="0" style="animation-delay:-6s">
-<text x="158" y="90" font-size="7.5" fill="#b4a0ff" font-weight="bold">~/oss/dora-rs/dora-hub</text>
+<g class="page" opacity="0" style="animation-delay:-12s">
+<text x="158" y="90" font-size="7.5" fill="#b4a0ff" font-weight="bold">~/oss/kornia/kornia-rs</text>
 <text x="158" y="101" font-size="7.8" fill="#ffe7b4" >$ git remote -v</text>
-<text x="158" y="112" font-size="7.6" fill="#d3ecff" >$ gh pr view 119</text>
-<text x="158" y="123" font-size="7.6" fill="#75f5ca" font-weight="bold">MERGED  #119  12/24</text>
+<text x="158" y="112" font-size="7.6" fill="#d3ecff" >$ gh pr view 2150</text>
+<text x="158" y="123" font-size="7.6" fill="#75f5ca" font-weight="bold">MERGED  #2150  12/31</text>
 <g class="led">
-<path fill="#75f5ca" d="M251 117h4v7h-4Z"/>
+<path fill="#75f5ca" d="M255 117h4v7h-4Z"/>
+</g>
+</g>
+<g class="page" opacity="0" style="animation-delay:-6s">
+<text x="158" y="90" font-size="7.5" fill="#b4a0ff" font-weight="bold">~/oss/maplibre/martin</text>
+<text x="158" y="101" font-size="7.8" fill="#ffe7b4" >$ git fetch upstream</text>
+<text x="158" y="112" font-size="7.6" fill="#d3ecff" >$ gh pr view 4229</text>
+<text x="158" y="123" font-size="7.6" fill="#75f5ca" font-weight="bold">MERGED  #4229  12/27</text>
+<g class="led">
+<path fill="#75f5ca" d="M255 117h4v7h-4Z"/>
 </g>
 </g>
 <g transform="translate(322 0) scale(-1 1)"><g class="typing" opacity="0"><path d="M0 94h155v9H0Z" fill="#0d1e2d"/></g></g>
