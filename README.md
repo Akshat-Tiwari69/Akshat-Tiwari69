@@ -4,7 +4,7 @@
 
 <p><a href="https://tiwaribabu.in"><img src="./studio/about.svg" width="100%" alt="Akshat Tiwari · Computer science and AI at SRMIST. I build mapping and document search tools. Visit my portfolio."></a></p>
 
-<p><img src="./studio/merges.svg" width="100%" alt="16 OSS merges across 6 repositories, 16 in the last 30 days. 3 stars."></p>
+<p><img src="./studio/merges.svg" width="100%" alt="17 OSS merges across 6 repositories, 17 in the last 30 days. 3 stars."></p>
 
 <p><img src="./studio/projects.svg" width="100%" alt="Projects"></p>
 
